@@ -1,0 +1,157 @@
+15:54:10.169 request:
+1 > POST https://api.demoblaze.com/signup
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 59
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"login_ok_1781729649677","password":"Test1234"}
+
+15:54:10.791 response time in milliseconds: 620,02
+1 < 200
+1 < Content-Length: 3
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:09 GMT
+1 < server: Google Frontend
+1 < x-cloud-trace-context: e24a9e9c15a6a60d716a6376513fe305;o=1
+""
+
+
+15:54:10.813 request:
+1 > POST https://api.demoblaze.com/login
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 59
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"login_ok_1781729649677","password":"Test1234"}
+
+15:54:11.284 response time in milliseconds: 469,54
+1 < 200
+1 < Transfer-Encoding: chunked
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:09 GMT
+1 < server: Google Frontend
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 2b83b9f3c7dc0b4ad9f54fbb8046b2af
+"Auth_token: bG9naW5fb2tfMTc4MTcyOTY0OTY3NzE3ODIzMjk="
+
+
+15:54:11.294 [print] TC03 - Login exitoso. Token recibido: "Auth_token: bG9naW5fb2tfMTc4MTcyOTY0OTY3NzE3ODIzMjk="
+
+15:54:11.335 request:
+1 > POST https://api.demoblaze.com/signup
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 69
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"login_fail_1781729651313","password":"ClaveCorrecta123"}
+
+15:54:11.746 response time in milliseconds: 411,06
+1 < 200
+1 < Content-Length: 3
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:10 GMT
+1 < server: Google Frontend
+1 < x-cloud-trace-context: 3069696b76eca26aa82099e2c1c2b78f
+""
+
+
+15:54:11.759 request:
+1 > POST https://api.demoblaze.com/login
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 71
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"login_fail_1781729651313","password":"ClaveIncorrecta999"}
+
+15:54:12.224 response time in milliseconds: 463,94
+1 < 200
+1 < Transfer-Encoding: chunked
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:10 GMT
+1 < server: Google Frontend
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 01c74ccdf4bf16b83ac900e66401f529
+{"errorMessage":"Wrong password."}
+
+
+15:54:12.246 [print] TC04 - Login fallido esperado. Respuesta: {
+  "errorMessage": "Wrong password."
+}
+
+15:54:12.349 request:
+1 > POST https://api.demoblaze.com/signup
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 55
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"user_1781729652333","password":"Test1234"}
+
+15:54:12.860 response time in milliseconds: 510,27
+1 < 200
+1 < Content-Length: 3
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:11 GMT
+1 < server: Google Frontend
+1 < x-cloud-trace-context: 62df6f009f50a3a9c1043eb129359535
+""
+
+
+15:54:12.863 [print] TC01 - Username creado: user_1781729652333
+15:54:12.865 [print] TC01 - Respuesta: ""
+
+15:54:12.889 request:
+1 > POST https://api.demoblaze.com/signup
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 61
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"reto_exist_1781729652876","password":"Test1234"}
+
+15:54:13.385 response time in milliseconds: 495,05
+1 < 200
+1 < Content-Length: 3
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:11 GMT
+1 < server: Google Frontend
+1 < x-cloud-trace-context: 7693c47f1ab27af9d6e4317db022acb3
+""
+
+
+15:54:13.397 request:
+1 > POST https://api.demoblaze.com/signup
+1 > Accept-Encoding: gzip,deflate
+1 > Connection: Keep-Alive
+1 > Content-Length: 61
+1 > Content-Type: application/json; charset=UTF-8
+1 > Host: api.demoblaze.com
+1 > User-Agent: Apache-HttpClient/4.5.12 (Java/1.8.0_202)
+{"username":"reto_exist_1781729652876","password":"Test1234"}
+
+15:54:13.770 response time in milliseconds: 372,93
+1 < 200
+1 < Transfer-Encoding: chunked
+1 < content-type: application/json
+1 < date: Wed, 17 Jun 2026 20:54:12 GMT
+1 < server: Google Frontend
+1 < vary: Accept-Encoding
+1 < x-cloud-trace-context: 15ab5746e1ec73434d41ad267b2ab81b
+{"errorMessage":"This user already exist."}
+
+
+15:54:13.775 [print] TC02 - Username duplicado: reto_exist_1781729652876
+15:54:13.777 [print] TC02 - Respuesta: {
+  "errorMessage": "This user already exist."
+}
+
